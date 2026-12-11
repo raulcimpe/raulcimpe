@@ -54,4 +54,4 @@ Data projects from my Computer Science degree:
 
 ---
 
-📫 [LinkedIn](https://linkedin.com/in/raul-cimpean)
+📫 [LinkedIn](https://linkedin.com/in/raulcimpean)
